@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎂 Happy Birthday Suji! 🎂</title>
+
+  <!-- ===== STYLESHEETS ===== -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+
+<!-- ============================================================
+     BACKGROUND AUDIO
+     Replace src with your actual bg-music.mp3 path.
+     Played on first keypad tap via main.js / passcode.js.
+     ============================================================ -->
+<audio id="bg-music" loop preload="none">
+  <source src="assets/audio/bg-music.mp3" type="audio/mpeg">
+</audio>
+
+
+<!-- ============================================================
+     PAGE 1  PASSCODE LOGIN   #page-1
+     ============================================================ -->
+<section id="page-1" aria-label="Login">
+
+  <div class="p1-left">
+
+    <div class="polaroid-wrap">
+      <div class="polaroid-ribbons">
+        <img src="assets/svgs/ui-elements/ribbon-corner.svg" alt="" width="28" height="38">
+        <img src="assets/svgs/ui-elements/ribbon-corner.svg" alt="" width="28" height="38">
+      </div>
+      <div class="polaroid-frame">
+        <div class="polaroid-photo">
+          <img src="assets/images/login-photo.jpg"
+               alt="Our photo"
+               onerror="this.style.display='none'; this.parentNode.innerHTML='📸'">
+        </div>
+        <p class="polaroid-caption">for you 💙</p>
+      </div>
+    </div>
+
+    <img src="assets/svgs/characters/login-bear.svg"
+         alt="Cute white bear" width="80" height="90">
+  </div>
+
+  <div class="p1-right">
+    <h2>Enter a passcode ✨</h2>
+
+    <div class="passcode-display" aria-label="Passcode input">
+      <div class="passcode-box" id="box0"></div>
+      <div class="passcode-box" id="box1"></div>
+      <div class="passcode-box" id="box2"></div>
+      <div class="passcode-box" id="box3"></div>
+    </div>
+
+    <div class="keypad" role="group" aria-label="Number keypad">
+      <button class="key-btn" data-key="1">1</button>
+      <button class="key-btn" data-key="2">2</button>
+      <button class="key-btn" data-key="3">3</button>
+      <button class="key-btn" data-key="4">4</button>
+      <button class="key-btn" data-key="5">5</button>
+      <button class="key-btn" data-key="6">6</button>
+      <button class="key-btn" data-key="7">7</button>
+      <button class="key-btn" data-key="8">8</button>
+      <button class="key-btn" data-key="9">9</button>
+      <button class="key-btn" data-key="*">✱</button>
+      <button class="key-btn" data-key="0">0</button>
+      <button class="key-btn" data-key="#">⌗</button>
+    </div>
+
+    <a href="#page-2" id="next-btn-1" class="btn invisible">NEXT →</a>
+  </div>
+
+  <span class="footer-url">https://legendbhaiya.onrender.com/#page-1</span>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 2  BIRTHDAY GREETING   #page-2
+     ============================================================ -->
+<section id="page-2" aria-label="Birthday greeting">
+
+  <div class="confetti-container" id="confetti" aria-hidden="true"></div>
+
+  <h1 class="p2-happy">HAPPY</h1>
+
+  <img src="assets/svgs/characters/party-friends.svg"
+       alt="Bears and chick celebrating with a birthday cake"
+       width="320" height="230">
+
+  <h1 class="p2-birthday">BIRTHDAY!</h1>
+
+  <a href="#page-3" class="btn" style="margin-top:10px;">NEXT →</a>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 3  TRICK QUESTION   #page-3
+     ============================================================ -->
+<section id="page-3" aria-label="Trick question">
+
+  <h2 id="trick-heading">Are you ready for surprise? 🎁</h2>
+
+  <div id="trick-graphic">
+    <img src="assets/svgs/characters/kiss-bear.svg"
+         alt="Bear blowing a heart kiss" width="200" height="230">
+  </div>
+
+  <div id="angry-graphic" class="hidden" aria-hidden="true">
+    <img src="assets/svgs/characters/angry-rabbit.svg"
+         alt="Angry rabbit with a chainsaw" width="220" height="250">
+  </div>
+
+  <div class="trick-buttons" id="yesno-btns">
+    <a href="#page-4" class="btn btn--pink">YES 💕</a>
+    <button class="btn" id="no-btn">NO</button>
+  </div>
+
+  <div id="try-again-wrap" class="hidden" aria-hidden="true">
+    <button class="btn" id="try-again-btn">TRY AGAIN 😤</button>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 4  GIFT SELECTION   #page-4
+     ============================================================ -->
+<section id="page-4" aria-label="Gift selection">
+
+  <h2>Gift for you! 🎁</h2>
+  <p class="p4-sub">click any gift to open</p>
+
+  <div class="gifts-row">
+
+    <a href="#page-5" class="gift-link" aria-label="Open left gift">
+      <img src="assets/svgs/items/gift-box.svg"
+           alt="Blue gift box" width="130" height="155">
+    </a>
+
+    <a href="#page-6" class="gift-link" aria-label="Open middle gift">
+      <img src="assets/svgs/items/gift-box.svg"
+           alt="Blue gift box" width="150" height="178"
+           style="filter:hue-rotate(10deg) brightness(1.06);">
+    </a>
+
+    <a href="#page-7" class="gift-link" aria-label="Open right gift">
+      <img src="assets/svgs/items/gift-box.svg"
+           alt="Blue gift box" width="130" height="155">
+    </a>
+
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 5  I MISS US   #page-5
+     ============================================================ -->
+<section id="page-5" aria-label="I Miss Us">
+
+  <div class="kiss-bg" aria-hidden="true"></div>
+
+  <div class="miss-us-words">
+    <span class="cutout-strip cutout-strip--dark">I MISS US</span>
+    <span class="cutout-strip cutout-strip--pink cutout-strip--sm">TOGETHER</span>
+  </div>
+
+  <div class="miss-photos">
+    <div class="miss-photo">
+      <div class="miss-photo-inner">
+        <img src="assets/images/extreme-crops/crop-1.jpg" alt=""
+             onerror="this.style.display='none';this.parentNode.innerHTML='👁️'">
+      </div>
+    </div>
+    <div class="miss-photo">
+      <div class="miss-photo-inner">
+        <img src="assets/images/extreme-crops/crop-2.jpg" alt=""
+             onerror="this.style.display='none';this.parentNode.innerHTML='👀'">
+      </div>
+    </div>
+    <div class="miss-photo">
+      <div class="miss-photo-inner">
+        <img src="assets/images/extreme-crops/crop-3.jpg" alt=""
+             onerror="this.style.display='none';this.parentNode.innerHTML='💫'">
+      </div>
+    </div>
+  </div>
+
+  <a href="#page-4" class="btn">← BACK</a>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 6  MAKE A WISH   #page-6
+     ============================================================ -->
+<section id="page-6" aria-label="Make a wish">
+
+  <div id="wish-heading">Make a wish 🕯️</div>
+
+  <div id="birthday-wish" aria-live="polite">
+    <span class="line1">happy birthday</span>
+    <span class="line2">my love 💕</span>
+  </div>
+
+  <div id="cake-lit">
+    <img src="assets/svgs/items/cake-lit.svg"
+         alt="Birthday cake with lit candles" width="220" height="240">
+  </div>
+
+  <div id="cake-unlit" class="hidden" aria-hidden="true">
+    <img src="assets/svgs/items/cake-unlit.svg"
+         alt="Birthday cake with blown-out candles" width="220" height="240">
+  </div>
+
+  <div class="cake-action-row">
+    <button class="btn btn--pink" id="blow-btn">💨 BLOW</button>
+    <a href="#page-4" class="btn invisible" id="back-btn-6">← BACK</a>
+  </div>
+
+</section>
+
+
+<!-- ============================================================
+     PAGE 7  LOVE LETTER / SCRAPBOOK   #page-7
+     ============================================================ -->
+<section id="page-7" aria-label="Love letter">
+
+  <div class="scrapbook">
+
+    <!-- Back layer: open envelope -->
+    <div class="scrapbook-envelope" aria-hidden="true">
+      <img src="assets/svgs/items/open-envelope.svg" alt="" width="100%">
+    </div>
+
+    <!-- Middle layer: ruled notebook paper + letter -->
+    <div class="notebook-paper">
+      <div class="letter-text">
+        <span class="letter-greeting">Dear Suji,</span>
+
+        Happy Birthday, my love! 🎂 Today the whole world gets a little brighter
+        because you exist in it. I hope you know that every single day, you make
+        mine better just by being you.
+
+        <br><br>
+
+        You are the most wonderful person I have ever known — your laugh, your warmth,
+        the way you care about everything and everyone around you. I fall for you
+        a little more every single day.
+
+        <br><br>
+
+        I made this little surprise just for you, because you deserve all the magic
+        and joy in the world. You are my favourite person, my home, my everything. 💙
+
+        <br><br>
+
+        May this year bring you all your dreams, all your wishes, and everything
+        your beautiful heart desires.
+
+        <br><br>
+
+        I love you more than all the stars,
+        <span class="letter-signoff">Forever yours 💕</span>
+      </div>
+    </div>
+
+    <!-- Top layer: scattered scrapbook pieces -->
+
+    <div class="scrap-polaroid scrap-pol-1" aria-hidden="true">
+      <div class="scrap-polaroid-img">
+        <img src="assets/images/scrapbook/polaroid-1.jpg" alt=""
+             onerror="this.style.display='none';this.parentNode.innerHTML='📸'">
+      </div>
+    </div>
+
+    <div class="scrap-polaroid scrap-pol-2" aria-hidden="true">
+      <div class="scrap-polaroid-img">
+        <img src="assets/images/scrapbook/polaroid-2.jpg" alt=""
+             onerror="this.style.display='none';this.parentNode.innerHTML='🌸'">
+      </div>
+    </div>
+
+    <img src="assets/svgs/ui-elements/tape-piece.svg"
+         class="tape-strip tape-1" alt="" aria-hidden="true" width="64" height="20">
+    <img src="assets/svgs/ui-elements/tape-piece.svg"
+         class="tape-strip tape-2" alt="" aria-hidden="true" width="64" height="20">
+    <img src="assets/svgs/ui-elements/tape-piece.svg"
+         class="tape-strip tape-3" alt="" aria-hidden="true" width="64" height="20">
+
+    <img src="assets/svgs/ui-elements/blue-heart.svg"
+         class="scrap-heart" alt="" aria-hidden="true" width="48" height="46">
+
+    <img src="assets/svgs/ui-elements/love-sticker.svg"
+         class="scrap-love-sticker" alt="LOVE" width="90" height="36">
+
+  </div>
+
+  <a href="#page-4" class="btn" style="position:relative;z-index:20;margin-top:12px;">← BACK</a>
+
+</section>
+
+
+<!-- ============================================================
+     JAVASCRIPT (ES Modules)
+     ============================================================ -->
+<script type="module" src="js/main.js"></script>
+
+</body>
+</html>

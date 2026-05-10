@@ -1,0 +1,157 @@
+/* ============================================================
+   main.css — Global variables, resets, base typography
+   Birthday Surprise App
+   ============================================================ */
+
+/* ---------- Google Fonts ---------- */
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;600;700;800&family=Caveat:wght@400;600;700&display=swap');
+
+/* ---------- CSS Custom Properties ---------- */
+:root {
+  /* Colors */
+  --color-sky:          #7AB2E1;
+  --color-sky-dark:     #4a8bbf;
+  --color-sky-light:    #aed4f5;
+  --color-sky-pale:     #d4eaf8;
+  --color-white:        #ffffff;
+  --color-dark-blue:    #1a3a5c;
+  --color-mid-blue:     #3a7faf;
+  --color-pink:         #f78da7;
+  --color-pink-light:   #ffc0d0;
+  --color-pink-dark:    #f06080;
+  --color-red:          #e63946;
+  --color-red-dark:     #c0002a;
+  --color-gold:         #ffd700;
+  --color-cream:        #fffef7;
+  --color-dark:         #1a0a0a;
+
+  /* Typography */
+  --font-heading:    'Fredoka One', cursive;
+  --font-ui:         'Nunito', sans-serif;
+  --font-handwrite:  'Caveat', cursive;
+
+  /* Spacing */
+  --gap-xs:   6px;
+  --gap-sm:   12px;
+  --gap-md:   20px;
+  --gap-lg:   32px;
+  --gap-xl:   48px;
+
+  /* Radii */
+  --radius-pill: 50px;
+  --radius-card: 12px;
+  --radius-sm:   6px;
+
+  /* Shadows */
+  --shadow-soft:   0 4px 15px rgba(0,0,0,0.12);
+  --shadow-medium: 0 6px 24px rgba(0,0,0,0.18);
+  --shadow-strong: 0 8px 32px rgba(0,0,0,0.25);
+
+  /* Transitions */
+  --transition-fast:   0.2s ease;
+  --transition-base:   0.4s ease-in-out;
+  --transition-slow:   0.7s ease-in-out;
+}
+
+/* ---------- Reset ---------- */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* ---------- Custom Cursor ---------- */
+body {
+  font-family: var(--font-ui);
+  background: var(--color-sky);
+  min-height: 100vh;
+  overflow-x: hidden;
+  cursor: url('../assets/svgs/ui-elements/custom-cursor.svg') 12 12, auto;
+}
+
+/* Fallback cursor for elements */
+a, button { cursor: url('../assets/svgs/ui-elements/custom-cursor.svg') 12 12, pointer; }
+
+/* ---------- Base Typography ---------- */
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.1;
+}
+
+p, span, label {
+  font-family: var(--font-ui);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Global Button Styles ---------- */
+.btn {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+  padding: 12px 32px;
+  border: none;
+  border-radius: var(--radius-pill);
+  cursor: url('../assets/svgs/ui-elements/custom-cursor.svg') 12 12, pointer;
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--color-dark-blue);
+  box-shadow: var(--shadow-soft);
+  transition:
+    transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background var(--transition-fast);
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+  box-shadow: var(--shadow-medium);
+  background: var(--color-white);
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn--pink {
+  background: var(--color-pink);
+  color: var(--color-white);
+}
+.btn--pink:hover { background: var(--color-pink-dark); }
+
+.btn--red {
+  background: var(--color-red);
+  color: var(--color-white);
+}
+.btn--red:hover { background: #c0001a; }
+
+/* ---------- Utility Classes ---------- */
+.hidden           { display: none !important; }
+.invisible        { visibility: hidden; opacity: 0; pointer-events: none; }
+.visible-el       { visibility: visible !important; opacity: 1 !important; pointer-events: all !important; }
+
+.text-center      { text-align: center; }
+.text-heading     { font-family: var(--font-heading); }
+.text-handwrite   { font-family: var(--font-handwrite); }
+
+/* ---------- Inline SVG helper ---------- */
+.svg-icon {
+  display: inline-block;
+  vertical-align: middle;
+}

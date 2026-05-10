@@ -1,0 +1,619 @@
+/* ============================================================
+   layout.css — Flexbox/Grid structures for all 7 screens
+   Birthday Surprise App
+   ============================================================ */
+
+/* ============================================================
+   SECTION BASE — all screens share this
+   ============================================================ */
+section {
+  display: none;            /* hidden by default; router adds .active */
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+}
+
+section.active {
+  display: flex;
+}
+
+/* ============================================================
+   PAGE 1 — Login / Passcode
+   ============================================================ */
+#page-1 {
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  background: var(--color-sky);
+  padding: 24px;
+}
+
+/* Left column: polaroid + bear */
+.p1-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+/* Polaroid wrapper — holds ribbons + frame */
+.polaroid-wrap {
+  position: relative;
+  transform: rotate(-3deg);
+  filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.22));
+}
+
+/* SVG ribbons pinned at top corners */
+.polaroid-ribbons {
+  position: absolute;
+  top: -14px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 18px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* White polaroid frame */
+.polaroid-frame {
+  background: var(--color-white);
+  padding: 12px 12px 44px 12px;
+  width: 210px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.14);
+}
+
+/* Photo area inside frame */
+.polaroid-photo {
+  width: 186px;
+  height: 186px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #b8d4f0, #d4e8f8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 44px;
+}
+
+.polaroid-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.polaroid-caption {
+  text-align: center;
+  font-family: var(--font-handwrite);
+  font-size: 15px;
+  color: #999;
+  padding-top: 10px;
+}
+
+/* Footer URL watermark */
+.footer-url {
+  position: fixed;
+  bottom: 10px;
+  left: 14px;
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.45);
+  font-family: monospace;
+  letter-spacing: 0.3px;
+  pointer-events: none;
+}
+
+/* Right column: heading + keypad */
+.p1-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 22px;
+}
+
+.p1-right h2 {
+  font-family: var(--font-heading);
+  color: var(--color-white);
+  font-size: clamp(1.4rem, 4vw, 2rem);
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+
+/* 4-box passcode display */
+.passcode-display {
+  display: flex;
+  gap: 10px;
+}
+
+.passcode-box {
+  width: 46px;
+  height: 46px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  font-weight: 800;
+  color: var(--color-dark-blue);
+  box-shadow: var(--shadow-soft);
+  transition: background var(--transition-fast), transform var(--transition-fast);
+}
+
+.passcode-box.filled {
+  background: var(--color-dark-blue);
+  color: var(--color-white);
+  transform: scale(1.06);
+}
+
+.passcode-box.success { background: var(--color-pink); transform: scale(1.1); }
+.passcode-box.error   { background: var(--color-red);  transform: scale(1.05); }
+
+/* 3×4 keypad grid */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+.key-btn {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--color-dark-blue);
+  font-family: var(--font-ui);
+  font-size: 1.15rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast);
+}
+
+.key-btn:hover {
+  transform: scale(1.13);
+  background: var(--color-white);
+  box-shadow: var(--shadow-medium);
+}
+
+.key-btn:active { transform: scale(0.93); }
+
+/* ============================================================
+   PAGE 2 — Birthday Greeting
+   ============================================================ */
+#page-2 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  text-align: center;
+  padding: 24px;
+}
+
+/* Confetti layer */
+.confetti-container {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+/* All content above confetti */
+#page-2 > *:not(.confetti-container) { position: relative; z-index: 1; }
+
+.p2-happy {
+  font-family: var(--font-heading);
+  font-size: clamp(3rem, 13vw, 7rem);
+  color: var(--color-sky-dark);
+  -webkit-text-stroke: 3px var(--color-white);
+  text-stroke: 3px var(--color-white);
+  text-shadow: 3px 3px 0 var(--color-white);
+  letter-spacing: 6px;
+  line-height: 1;
+}
+
+.p2-birthday {
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 10vw, 5.5rem);
+  color: var(--color-pink);
+  -webkit-text-stroke: 2px var(--color-white);
+  text-stroke: 2px var(--color-white);
+  text-shadow: 2px 2px 0 var(--color-white);
+  letter-spacing: 4px;
+  line-height: 1;
+}
+
+/* ============================================================
+   PAGE 3 — Trick / Are you ready?
+   ============================================================ */
+#page-3 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  text-align: center;
+  padding: 32px;
+  transition: background var(--transition-base);
+}
+
+#page-3.state-angry { background: #1a0000; }
+
+#trick-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(1.8rem, 7vw, 3.2rem);
+  color: var(--color-white);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.2);
+  transition: color var(--transition-base), font-size var(--transition-base);
+}
+
+#trick-heading.angry-text {
+  color: var(--color-red);
+  font-size: clamp(2.2rem, 9vw, 4.2rem);
+  text-shadow: 0 0 24px rgba(230, 57, 70, 0.75);
+}
+
+.trick-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+/* ============================================================
+   PAGE 4 — Gift Selection
+   ============================================================ */
+#page-4 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  text-align: center;
+  padding: 32px;
+}
+
+#page-4 h2 {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 8vw, 3.8rem);
+  color: var(--color-white);
+  text-shadow: 0 3px 14px rgba(0, 0, 0, 0.2);
+}
+
+#page-4 .p4-sub {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.gifts-row {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+
+.gift-link {
+  display: block;
+  cursor: url('../assets/svgs/ui-elements/custom-cursor.svg') 12 12, pointer;
+  transition: filter var(--transition-fast);
+  text-decoration: none;
+}
+
+.gift-link:hover {
+  filter: brightness(1.12) drop-shadow(0 10px 22px rgba(0, 0, 0, 0.28));
+}
+
+/* ============================================================
+   PAGE 5 — I Miss Us
+   ============================================================ */
+#page-5 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 28px;
+  padding: 32px;
+  text-align: center;
+  background: var(--color-dark) !important;
+}
+
+/* Lipstick kiss bg pattern layer */
+.kiss-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0.55;
+  pointer-events: none;
+  background-image: url('../assets/svgs/ui-elements/kiss-pattern.svg');
+  background-size: 140px 140px;
+}
+
+/* All content above bg */
+#page-5 > *:not(.kiss-bg) { position: relative; z-index: 2; }
+
+/* Cutout / ripped-paper text */
+.miss-us-words {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: center;
+}
+
+.cutout-strip {
+  display: inline-block;
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 8vw, 3.6rem);
+  letter-spacing: 5px;
+  color: var(--color-white);
+  background: #111;
+  padding: 10px 24px;
+  border-radius: 3px;
+  box-shadow: 4px 4px 0 #000;
+  clip-path: polygon(1% 0%, 99% 2%, 100% 98%, 0% 100%);
+}
+
+.cutout-strip--pink  { background: #7a0000; transform: rotate(1.5deg); }
+.cutout-strip--dark  { transform: rotate(-2deg); }
+.cutout-strip--sm    { font-size: clamp(1.4rem, 5vw, 2.2rem); transform: rotate(-1deg); }
+
+/* Three overlapping polaroids */
+.miss-photos {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.miss-photo {
+  background: var(--color-white);
+  padding: 6px 6px 6px 6px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.45);
+  width: 136px;
+  flex-shrink: 0;
+}
+
+.miss-photo-inner {
+  width: 124px;
+  height: 124px;
+  overflow: hidden;
+  background: #2a2a2a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+}
+
+.miss-photo-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.miss-photo:nth-child(1) { transform: rotate(-4deg) translateX(12px); z-index: 3; }
+.miss-photo:nth-child(2) { transform: rotate(2deg);  z-index: 4; margin-left: -22px; margin-right: -22px; }
+.miss-photo:nth-child(3) { transform: rotate(-2deg) translateX(-12px); z-index: 3; }
+
+/* ============================================================
+   PAGE 6 — Make a Wish / Cake
+   ============================================================ */
+#page-6 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 22px;
+  text-align: center;
+  padding: 32px;
+}
+
+#wish-heading {
+  font-family: var(--font-heading);
+  font-size: clamp(2rem, 8vw, 3.6rem);
+  color: var(--color-white);
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.2);
+  transition: opacity var(--transition-slow);
+}
+
+#birthday-wish {
+  font-family: var(--font-heading);
+  text-align: center;
+  line-height: 1.35;
+  opacity: 0;
+  transition: opacity var(--transition-slow);
+}
+
+#birthday-wish.visible { opacity: 1; }
+
+#birthday-wish .line1 {
+  display: block;
+  font-size: clamp(2rem, 8vw, 3.6rem);
+  color: var(--color-white);
+}
+
+#birthday-wish .line2 {
+  display: block;
+  font-size: clamp(1.8rem, 7vw, 3rem);
+  color: var(--color-pink);
+  -webkit-text-stroke: 1px var(--color-white);
+}
+
+.cake-action-row {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================================================
+   PAGE 7 — Love Letter / Scrapbook
+   ============================================================ */
+#page-7 {
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 28px 20px 40px;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+/* Outer scrapbook container — all abs-positioned pieces live here */
+.scrapbook {
+  position: relative;
+  width: min(580px, 95vw);
+  min-height: 600px;
+}
+
+/* Large open envelope — bottom layer */
+.scrapbook-envelope {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1;
+}
+
+/* Ruled notebook paper */
+.notebook-paper {
+  position: relative;
+  z-index: 5;
+  background: var(--color-cream);
+  background-image: repeating-linear-gradient(
+    transparent,
+    transparent 27px,
+    #b8d4e8 27px,
+    #b8d4e8 28px
+  );
+  border-radius: 4px;
+  padding: 32px 40px 44px 72px;
+  margin: 64px 22px 22px 22px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.22);
+  min-height: 440px;
+  border-left: 2px solid rgba(247, 141, 167, 0.5);
+}
+
+/* Red margin line */
+.notebook-paper::before {
+  content: '';
+  position: absolute;
+  left: 52px;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(247, 141, 167, 0.55);
+}
+
+/* Handwritten letter */
+.letter-text {
+  font-family: var(--font-handwrite);
+  font-size: 1.18rem;
+  line-height: 1.78;
+  color: #333;
+}
+
+.letter-greeting {
+  font-size: 1.45rem;
+  color: var(--color-dark-blue);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+
+.letter-signoff {
+  display: block;
+  margin-top: 14px;
+  font-size: 1.35rem;
+  color: var(--color-pink);
+  font-weight: 700;
+}
+
+/* Scattered scrapbook polaroids */
+.scrap-polaroid {
+  position: absolute;
+  background: var(--color-white);
+  padding: 8px 8px 30px 8px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+  width: 106px;
+}
+
+.scrap-polaroid-img {
+  width: 90px;
+  height: 90px;
+  overflow: hidden;
+  background: linear-gradient(135deg, #b8d4f0, #d4e8f8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+}
+
+.scrap-polaroid-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Polaroid 1: top-right */
+.scrap-pol-1 { top: 50px;  right: 6px;   transform: rotate(6deg);  }
+/* Polaroid 2: bottom-left */
+.scrap-pol-2 { bottom: 85px; left: -8px; transform: rotate(-8deg); }
+
+/* Scotch tape strips */
+.tape-strip {
+  position: absolute;
+  background: rgba(180, 220, 255, 0.42);
+  border: 1px solid rgba(150, 200, 255, 0.28);
+  border-radius: 2px;
+  z-index: 12;
+}
+.tape-1 { width: 54px; height: 16px; top: 62px;  left: 36px;  transform: rotate(-36deg); }
+.tape-2 { width: 54px; height: 16px; bottom: 96px; right: 20px; transform: rotate(22deg); }
+.tape-3 { width: 64px; height: 16px; top: 200px; right: 4px;  transform: rotate(46deg); }
+
+/* Heart SVG sticker */
+.scrap-heart {
+  position: absolute;
+  top: 52px;
+  left: -6px;
+  z-index: 11;
+  transform: rotate(-12deg);
+}
+
+/* LOVE text sticker */
+.scrap-love-sticker {
+  position: absolute;
+  bottom: 88px;
+  right: 12px;
+  z-index: 12;
+  background: var(--color-pink);
+  color: var(--color-white);
+  font-family: var(--font-heading);
+  font-size: 0.88rem;
+  letter-spacing: 2.5px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transform: rotate(5deg);
+}
+
+/* ============================================================
+   RESPONSIVE — Mobile first adjustments
+   ============================================================ */
+@media (max-width: 640px) {
+  /* Page 1: stack vertically on small screens */
+  #page-1 {
+    flex-direction: column;
+    gap: 28px;
+    padding-top: 36px;
+    padding-bottom: 36px;
+  }
+
+  .key-btn { width: 52px; height: 52px; }
+
+  /* Page 4: smaller gaps for gifts row */
+  .gifts-row { gap: 18px; }
+
+  /* Page 5: photos slightly smaller */
+  .miss-photo       { width: 110px; }
+  .miss-photo-inner { width: 98px; height: 98px; }
+
+  /* Page 7: scrapbook full-width */
+  .notebook-paper { padding-left: 54px; }
+}

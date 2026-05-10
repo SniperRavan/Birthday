@@ -1,0 +1,184 @@
+/* ============================================================
+   animations.css — Keyframes, transitions, motion effects
+   Birthday Surprise App
+   ============================================================ */
+
+/* ============================================================
+   PAGE TRANSITIONS
+   ============================================================ */
+
+/* Fade + slight rise for section entrance */
+@keyframes pageEnter {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+section.active {
+  animation: pageEnter 0.45s ease-in-out both;
+}
+
+/* ============================================================
+   PASSCODE BOXES
+   ============================================================ */
+
+/* Pulse when a correct digit is entered */
+@keyframes dotPop {
+  0%   { transform: scale(0.6); }
+  60%  { transform: scale(1.25); }
+  100% { transform: scale(1.06); }
+}
+
+.passcode-box.filled {
+  animation: dotPop 0.22s ease-out both;
+}
+
+/* Shake on wrong passcode */
+@keyframes shakeBox {
+  0%, 100% { transform: translateX(0); }
+  18%  { transform: translateX(-7px) rotate(-2deg); }
+  36%  { transform: translateX(7px)  rotate(2deg); }
+  54%  { transform: translateX(-4px) rotate(-1deg); }
+  72%  { transform: translateX(4px)  rotate(1deg); }
+}
+
+.passcode-box.error {
+  animation: shakeBox 0.5s ease both;
+}
+
+/* Success pulse sequence */
+@keyframes successGlow {
+  0%   { transform: scale(1); box-shadow: 0 0 0 0 rgba(247, 141, 167, 0.6); }
+  50%  { transform: scale(1.12); box-shadow: 0 0 0 10px rgba(247, 141, 167, 0); }
+  100% { transform: scale(1.08); }
+}
+
+.passcode-box.success {
+  animation: successGlow 0.5s ease both;
+}
+
+/* ============================================================
+   CONFETTI — Page 2
+   ============================================================ */
+
+@keyframes confettiFall {
+  0%   { transform: translateY(-30px) rotate(0deg);   opacity: 1; }
+  80%  { opacity: 1; }
+  100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+}
+
+.confetti-item {
+  position: absolute;
+  pointer-events: none;
+  animation: confettiFall linear infinite;
+}
+
+/* ============================================================
+   TRICK HEADING — Page 3
+   ============================================================ */
+
+@keyframes angerShake {
+  0%, 100% { transform: translateX(0) rotate(0); }
+  15%  { transform: translateX(-10px) rotate(-2.5deg); }
+  30%  { transform: translateX(10px)  rotate(2.5deg); }
+  45%  { transform: translateX(-6px)  rotate(-1.5deg); }
+  60%  { transform: translateX(6px)   rotate(1.5deg); }
+  75%  { transform: translateX(-3px)  rotate(-0.5deg); }
+}
+
+#trick-heading.angry-text {
+  animation: angerShake 0.55s ease both;
+}
+
+/* Graphic swap fade */
+@keyframes swapIn {
+  from { opacity: 0; transform: scale(0.85) rotate(-5deg); }
+  to   { opacity: 1; transform: scale(1)    rotate(0deg); }
+}
+
+#angry-graphic { animation: swapIn 0.4s ease-in-out both; }
+#trick-graphic { animation: swapIn 0.4s ease-in-out both; }
+
+/* ============================================================
+   GIFT BOXES — Page 4  (hover float loop)
+   ============================================================ */
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-14px); }
+}
+
+/* Applied via JS or directly in layout; delay offsets defined here */
+.gift-link { animation: float 3.2s ease-in-out infinite; }
+.gift-link:nth-child(1) { animation-delay: 0s; }
+.gift-link:nth-child(2) { animation-delay: 0.6s; }
+.gift-link:nth-child(3) { animation-delay: 1.1s; }
+
+/* ============================================================
+   CAKE BLOW — Page 6
+   ============================================================ */
+
+/* Smoke wisps on unlit candles */
+@keyframes smokeRise {
+  0%   { transform: translateY(0)   scaleX(1);   opacity: 0.7; }
+  50%  { transform: translateY(-12px) scaleX(1.4); opacity: 0.4; }
+  100% { transform: translateY(-24px) scaleX(0.6); opacity: 0; }
+}
+
+.smoke-wisp {
+  animation: smokeRise 2s ease-out infinite;
+}
+
+/* ============================================================
+   LOVE LETTER — Page 7  (subtle float for heart sticker)
+   ============================================================ */
+
+@keyframes heartBob {
+  0%, 100% { transform: rotate(-12deg) translateY(0); }
+  50%       { transform: rotate(-12deg) translateY(-5px); }
+}
+
+.scrap-heart { animation: heartBob 3s ease-in-out infinite; }
+
+/* ============================================================
+   GLOBAL FADE UTILITIES
+   ============================================================ */
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+.fade-in  { animation: fadeIn  0.45s ease-in-out both; }
+.fade-out { animation: fadeOut 0.35s ease-in-out both; }
+
+/* ============================================================
+   SPARKLE / STAR PULSE (used on gift page decorative stars)
+   ============================================================ */
+
+@keyframes starPulse {
+  0%, 100% { opacity: 1;   transform: scale(1); }
+  50%       { opacity: 0.4; transform: scale(0.7) rotate(20deg); }
+}
+
+.star-sparkle {
+  display: inline-block;
+  animation: starPulse 2s ease-in-out infinite;
+}
+
+/* ============================================================
+   NEXT BUTTON REVEAL (Page 1)
+   ============================================================ */
+
+@keyframes btnReveal {
+  from { opacity: 0; transform: scale(0.85) translateY(8px); }
+  to   { opacity: 1; transform: scale(1)    translateY(0); }
+}
+
+#next-btn-1.visible-el {
+  animation: btnReveal 0.5s ease-out both;
+}

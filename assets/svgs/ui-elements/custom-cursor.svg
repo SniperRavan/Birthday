@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <!-- Drop shadow for visibility on all backgrounds -->
+  <path d="M12 22 Q4 14 4 9 Q4 4 8 4 Q10 4 12 7 Q14 4 16 4 Q20 4 20 9 Q20 14 12 22 Z"
+        fill="rgba(0,0,0,0.2)" transform="translate(1,1.5)"/>
+  <!-- Heart body -->
+  <path d="M12 21 Q4 13 4 8 Q4 3 8 3 Q10 3 12 6 Q14 3 16 3 Q20 3 20 8 Q20 13 12 21 Z"
+        fill="#f78da7"/>
+  <!-- Highlight -->
+  <ellipse cx="9" cy="7" rx="2.5" ry="1.8" fill="white" opacity="0.45" transform="rotate(-25 9 7)"/>
+</svg>

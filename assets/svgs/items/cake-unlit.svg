@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="240" viewBox="0 0 220 240">
+  <defs>
+    <linearGradient id="tier1FrontU" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#5a9fd4"/>
+      <stop offset="100%" stop-color="#3a7faf"/>
+    </linearGradient>
+    <linearGradient id="tier2FrontU" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#4a8bbf"/>
+      <stop offset="100%" stop-color="#2a6090"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Plate shadow -->
+  <ellipse cx="110" cy="234" rx="72" ry="9" fill="rgba(0,0,0,0.1)"/>
+
+  <!-- ===== CANDLES (5) — unlit, slightly tilted from the blow ===== -->
+  <rect x="44"  y="62" width="10" height="30" rx="4" fill="#f78da7"/>
+  <rect x="44"  y="58" width="10" height="6"  rx="3" fill="#f06080"/>
+  <rect x="68"  y="54" width="10" height="38" rx="4" fill="#ffd700"/>
+  <rect x="68"  y="50" width="10" height="6"  rx="3" fill="#f0c000"/>
+  <rect x="105" y="50" width="10" height="42" rx="4" fill="#f78da7"/>
+  <rect x="105" y="46" width="10" height="6"  rx="3" fill="#f06080"/>
+  <rect x="142" y="54" width="10" height="38" rx="4" fill="#ffd700"/>
+  <rect x="142" y="50" width="10" height="6"  rx="3" fill="#f0c000"/>
+  <rect x="166" y="62" width="10" height="30" rx="4" fill="#f78da7"/>
+  <rect x="166" y="58" width="10" height="6"  rx="3" fill="#f06080"/>
+
+  <!-- Tiny black char tips (burnt wicks) -->
+  <circle cx="49"  cy="57" r="2.5" fill="#333"/>
+  <circle cx="73"  cy="49" rx="2.5" ry="2" fill="#333"/>
+  <circle cx="110" cy="45" r="2.5" fill="#333"/>
+  <circle cx="147" cy="49" r="2.5" fill="#333"/>
+  <circle cx="171" cy="57" r="2.5" fill="#333"/>
+
+  <!-- ===== SMOKE WISPS (animated via CSS class) ===== -->
+  <!-- Wisp 1 -->
+  <path class="smoke-wisp" d="M49 54 Q45 46 49 38 Q53 30 49 22"
+        stroke="#ccc" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.7"
+        style="animation-delay:0s"/>
+  <!-- Wisp 2 -->
+  <path class="smoke-wisp" d="M73 46 Q69 38 73 30 Q77 22 73 14"
+        stroke="#ccc" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.6"
+        style="animation-delay:0.3s"/>
+  <!-- Wisp 3 -->
+  <path class="smoke-wisp" d="M110 42 Q106 34 110 26 Q114 18 110 10"
+        stroke="#ccc" stroke-width="2.5" fill="none" stroke-linecap="round" opacity="0.65"
+        style="animation-delay:0.1s"/>
+  <!-- Wisp 4 -->
+  <path class="smoke-wisp" d="M147 46 Q143 38 147 30 Q151 22 147 14"
+        stroke="#ccc" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.6"
+        style="animation-delay:0.4s"/>
+  <!-- Wisp 5 -->
+  <path class="smoke-wisp" d="M171 54 Q167 46 171 38 Q175 30 171 22"
+        stroke="#ccc" stroke-width="2.2" fill="none" stroke-linecap="round" opacity="0.7"
+        style="animation-delay:0.2s"/>
+
+  <!-- ===== TOP TIER ===== -->
+  <ellipse cx="110" cy="92" rx="52" ry="11" fill="#aed4f5"/>
+  <rect x="58" y="92" width="104" height="56" rx="6" fill="url(#tier1FrontU)"/>
+  <path d="M58 104 Q68 97 78 104 Q88 97 98 104 Q108 97 118 104 Q128 97 138 104 Q148 97 158 104 Q162 97 162 104"
+        stroke="white" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <circle cx="80"  cy="124" r="5.5" fill="white"   opacity="0.55"/>
+  <circle cx="100" cy="130" r="5.5" fill="#f78da7" opacity="0.8"/>
+  <circle cx="120" cy="124" r="5.5" fill="white"   opacity="0.55"/>
+  <circle cx="140" cy="130" r="5.5" fill="#ffd700" opacity="0.75"/>
+  <ellipse cx="78" cy="106" rx="10" ry="6" fill="white" opacity="0.14" transform="rotate(-18 78 106)"/>
+
+  <!-- ===== BOTTOM TIER ===== -->
+  <ellipse cx="110" cy="148" rx="72" ry="13" fill="#7AB2E1"/>
+  <rect x="38" y="148" width="144" height="78" rx="8" fill="url(#tier2FrontU)"/>
+  <path d="M38 164 Q52 156 66 164 Q80 156 94 164 Q108 156 122 164 Q136 156 150 164 Q164 156 178 164 Q182 156 182 164"
+        stroke="white" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <circle cx="62"  cy="186" r="6" fill="white"   opacity="0.55"/>
+  <circle cx="86"  cy="194" r="6" fill="#f78da7" opacity="0.8"/>
+  <circle cx="110" cy="188" r="6" fill="#ffd700" opacity="0.75"/>
+  <circle cx="134" cy="194" r="6" fill="#f78da7" opacity="0.8"/>
+  <circle cx="158" cy="186" r="6" fill="white"   opacity="0.55"/>
+  <path d="M38 220 Q60 214 82 220 Q104 214 126 220 Q148 214 170 220 Q176 214 182 220"
+        stroke="white" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.4"/>
+  <ellipse cx="65" cy="168" rx="12" ry="7" fill="white" opacity="0.12" transform="rotate(-18 65 168)"/>
+</svg>

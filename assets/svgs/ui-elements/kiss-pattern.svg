@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="140" viewBox="0 0 140 140">
+  <!-- Kiss 1 — top left, rotated -->
+  <g transform="rotate(-35, 28, 28)">
+    <!-- Upper lip -->
+    <path d="M14 24 Q18 18 22 22 Q26 18 30 22 Q26 28 22 26 Q18 28 14 24 Z" fill="#c0003a" opacity="0.55"/>
+    <!-- Lower lip -->
+    <path d="M14 24 Q22 34 30 24" stroke="#c0003a" stroke-width="5" fill="none" stroke-linecap="round" opacity="0.55"/>
+  </g>
+
+  <!-- Kiss 2 — center, larger -->
+  <g transform="rotate(20, 80, 65)">
+    <path d="M62 60 Q68 52 74 57 Q80 52 86 57 Q80 65 74 62 Q68 65 62 60 Z" fill="#b00030" opacity="0.50"/>
+    <path d="M62 60 Q74 74 86 60" stroke="#b00030" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.50"/>
+  </g>
+
+  <!-- Kiss 3 — bottom right, small -->
+  <g transform="rotate(-15, 110, 108)">
+    <path d="M98 104 Q102 98 106 101 Q110 98 114 101 Q110 107 106 105 Q102 107 98 104 Z" fill="#c0003a" opacity="0.45"/>
+    <path d="M98 104 Q106 112 114 104" stroke="#c0003a" stroke-width="4.5" fill="none" stroke-linecap="round" opacity="0.45"/>
+  </g>
+
+  <!-- Kiss 4 — top right -->
+  <g transform="rotate(40, 118, 26)">
+    <path d="M106 22 Q110 16 114 19 Q118 16 122 19 Q118 25 114 23 Q110 25 106 22 Z" fill="#b00030" opacity="0.4"/>
+    <path d="M106 22 Q114 30 122 22" stroke="#b00030" stroke-width="4" fill="none" stroke-linecap="round" opacity="0.4"/>
+  </g>
+
+  <!-- Kiss 5 — bottom left, tiny -->
+  <g transform="rotate(-50, 22, 112)">
+    <path d="M14 108 Q17 103 20 106 Q23 103 26 106 Q23 111 20 109 Q17 111 14 108 Z" fill="#c0003a" opacity="0.4"/>
+    <path d="M14 108 Q20 115 26 108" stroke="#c0003a" stroke-width="3.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+  </g>
+</svg>

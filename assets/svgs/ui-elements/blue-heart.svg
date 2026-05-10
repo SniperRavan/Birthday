@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" viewBox="0 0 48 46">
+  <!-- Shadow -->
+  <path d="M24 44 Q8 30 8 18 Q8 8 16 8 Q20 8 24 14 Q28 8 32 8 Q40 8 40 18 Q40 30 24 44 Z"
+        fill="rgba(0,0,0,0.15)" transform="translate(2,2)"/>
+  <!-- Heart body -->
+  <path d="M24 43 Q7 29 7 17 Q7 7 15 7 Q19 7 24 13 Q29 7 33 7 Q41 7 41 17 Q41 29 24 43 Z"
+        fill="#7AB2E1"/>
+  <!-- Inner highlight -->
+  <path d="M24 38 Q12 26 12 18 Q12 12 17 12 Q20 12 24 17 Q28 12 31 12 Q36 12 36 18 Q36 26 24 38 Z"
+        fill="#aed4f5" opacity="0.45"/>
+  <!-- Shine spot -->
+  <ellipse cx="17" cy="14" rx="4" ry="3" fill="white" opacity="0.4" transform="rotate(-30 17 14)"/>
+</svg>

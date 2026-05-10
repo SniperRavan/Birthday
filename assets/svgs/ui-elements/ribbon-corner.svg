@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="42" viewBox="0 0 32 42">
+  <!-- Ribbon/pin head (top) -->
+  <rect x="0" y="0" width="32" height="10" rx="3" fill="#5a9fd4"/>
+  <!-- Ribbon body tapering to a point -->
+  <path d="M4 10 L28 10 L28 32 L16 42 L4 32 Z" fill="#7AB2E1"/>
+  <!-- Center crease line -->
+  <line x1="16" y1="10" x2="16" y2="38" stroke="#5a9fd4" stroke-width="1.5" opacity="0.5"/>
+  <!-- Sheen highlight -->
+  <rect x="6" y="2" width="8" height="4" rx="2" fill="white" opacity="0.3"/>
+</svg>

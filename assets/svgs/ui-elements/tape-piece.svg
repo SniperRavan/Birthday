@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="20" viewBox="0 0 64 20">
+  <!-- Main tape body — semi-transparent blue-white -->
+  <rect x="0" y="0" width="64" height="20" rx="2"
+        fill="rgba(190,225,255,0.42)"
+        stroke="rgba(160,210,255,0.30)"
+        stroke-width="1"/>
+  <!-- Texture lines mimicking tape grain -->
+  <line x1="0"  y1="6"  x2="64" y2="6"  stroke="rgba(255,255,255,0.35)" stroke-width="0.8"/>
+  <line x1="0"  y1="10" x2="64" y2="10" stroke="rgba(255,255,255,0.25)" stroke-width="0.8"/>
+  <line x1="0"  y1="14" x2="64" y2="14" stroke="rgba(255,255,255,0.35)" stroke-width="0.8"/>
+  <!-- Left edge crinkle -->
+  <path d="M0 0 Q3 10 0 20" stroke="rgba(180,220,255,0.5)" stroke-width="1" fill="none"/>
+  <!-- Right edge crinkle -->
+  <path d="M64 0 Q61 10 64 20" stroke="rgba(180,220,255,0.5)" stroke-width="1" fill="none"/>
+  <!-- Center sheen -->
+  <rect x="10" y="3" width="44" height="5" rx="2" fill="white" opacity="0.18"/>
+</svg>

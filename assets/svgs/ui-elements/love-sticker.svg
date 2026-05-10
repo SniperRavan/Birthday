@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="90" height="36" viewBox="0 0 90 36">
+  <!-- Pill background -->
+  <rect x="0" y="0" width="90" height="36" rx="18" fill="#f78da7"/>
+  <!-- Inner highlight band -->
+  <rect x="4" y="4" width="82" height="14" rx="10" fill="white" opacity="0.2"/>
+  <!-- Shadow under pill -->
+  <rect x="2" y="30" width="86" height="6" rx="3" fill="rgba(0,0,0,0.12)"/>
+
+  <!-- Text: LOVE -->
+  <text x="45" y="24"
+        font-family="'Fredoka One', 'Arial Rounded MT Bold', Arial, sans-serif"
+        font-size="18"
+        font-weight="700"
+        fill="white"
+        text-anchor="middle"
+        letter-spacing="4">LOVE</text>
+
+  <!-- Heart accent -->
+  <path d="M80 16 Q81.5 13.5 83 16 Q84.5 13.5 86 16 L83 20 Z" fill="white" opacity="0.8"/>
+</svg>

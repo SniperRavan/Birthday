@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="165" viewBox="0 0 140 165">
+  <defs>
+    <linearGradient id="boxFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#5a9fd4"/>
+      <stop offset="100%" stop-color="#3a7faf"/>
+    </linearGradient>
+    <linearGradient id="boxRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#2a6090"/>
+      <stop offset="100%" stop-color="#1a4a70"/>
+    </linearGradient>
+    <linearGradient id="lidTop" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%"   stop-color="#aed4f5"/>
+      <stop offset="100%" stop-color="#7AB2E1"/>
+    </linearGradient>
+    <linearGradient id="lidRight" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%"   stop-color="#4a8bbf"/>
+      <stop offset="100%" stop-color="#2a6090"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Drop shadow -->
+  <ellipse cx="72" cy="161" rx="46" ry="6" fill="rgba(0,0,0,0.12)"/>
+
+  <!-- ===== BOX BODY ===== -->
+  <!-- Front face -->
+  <rect x="18" y="74" width="104" height="80" rx="4" fill="url(#boxFront)"/>
+  <!-- Right face (3D) -->
+  <polygon points="122,74 136,60 136,146 122,154" fill="url(#boxRight)"/>
+  <!-- Bottom-right edge (ground line) -->
+  <polygon points="18,154 122,154 136,146 22,146" fill="#1a4060" opacity="0.4"/>
+
+  <!-- ===== LID ===== -->
+  <!-- Front face of lid -->
+  <rect x="14" y="58" width="108" height="22" rx="4" fill="#4a8bbf"/>
+  <!-- Lid top face (3D) -->
+  <polygon points="14,58 28,44 136,44 122,58" fill="url(#lidTop)"/>
+  <!-- Lid right face (3D) -->
+  <polygon points="122,58 136,44 136,60 122,80" fill="url(#lidRight)"/>
+
+  <!-- ===== RED RIBBON — vertical ===== -->
+  <!-- On lid front -->
+  <rect x="60" y="58" width="18" height="22" fill="#c0002a"/>
+  <!-- On box front -->
+  <rect x="60" y="80" width="18" height="74" fill="#c0002a"/>
+  <!-- On lid top face -->
+  <polygon points="60,58 68,44 86,44 78,58" fill="#a00020"/>
+  <!-- On lid right face -->
+  <polygon points="78,58 86,44 86,62 78,80" fill="#900010"/>
+  <!-- On box right face -->
+  <polygon points="78,80 86,62 86,146 78,154" fill="#900010"/>
+
+  <!-- ===== RED RIBBON — horizontal ===== -->
+  <!-- On lid front -->
+  <rect x="14" y="64" width="108" height="10" fill="#e63946"/>
+  <!-- On box front -->
+  <rect x="18" y="80" width="104" height="10" fill="#e63946"/>
+  <!-- On lid top -->
+  <polygon points="14,64 28,52 136,52 122,64" fill="#c0002a"/>
+  <!-- On box right -->
+  <polygon points="122,80 136,66 136,78 122,92" fill="#c0002a"/>
+
+  <!-- ===== BOW ===== -->
+  <!-- Left loop -->
+  <ellipse cx="48" cy="46" rx="24" ry="13" fill="#e63946" transform="rotate(-30 48 46)"/>
+  <ellipse cx="48" cy="46" rx="16" ry="7"  fill="#c0002a" transform="rotate(-30 48 46)"/>
+  <!-- Right loop -->
+  <ellipse cx="96" cy="46" rx="24" ry="13" fill="#e63946" transform="rotate(30 96 46)"/>
+  <ellipse cx="96" cy="46" rx="16" ry="7"  fill="#c0002a" transform="rotate(30 96 46)"/>
+  <!-- Center knot -->
+  <circle cx="72" cy="48" r="11" fill="#c0002a"/>
+  <circle cx="72" cy="48" r="6"  fill="#e63946"/>
+
+  <!-- Shine highlight on front -->
+  <ellipse cx="42" cy="100" rx="10" ry="7" fill="white" opacity="0.13" transform="rotate(-20 42 100)"/>
+
+  <!-- Polka-dot texture on box front (subtle) -->
+  <circle cx="36"  cy="120" r="3" fill="white" opacity="0.08"/>
+  <circle cx="52"  cy="132" r="3" fill="white" opacity="0.08"/>
+  <circle cx="100" cy="116" r="3" fill="white" opacity="0.08"/>
+  <circle cx="108" cy="136" r="3" fill="white" opacity="0.08"/>
+</svg>

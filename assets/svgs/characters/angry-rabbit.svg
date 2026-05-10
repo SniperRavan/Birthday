@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="250" viewBox="0 0 220 250">
+
+  <!-- Long ears (slightly ruffled / bent from anger) -->
+  <ellipse cx="76"  cy="34" rx="14" ry="40" fill="#eeeeee" stroke="#ccc" stroke-width="1.5" transform="rotate(-12 76 34)"/>
+  <ellipse cx="76"  cy="34" rx="7"  ry="32" fill="#f5c0c0" transform="rotate(-12 76 34)"/>
+  <ellipse cx="144" cy="34" rx="14" ry="40" fill="#eeeeee" stroke="#ccc" stroke-width="1.5" transform="rotate(12 144 34)"/>
+  <ellipse cx="144" cy="34" rx="7"  ry="32" fill="#f5c0c0" transform="rotate(12 144 34)"/>
+
+  <!-- Head -->
+  <ellipse cx="110" cy="108" rx="56" ry="54" fill="#eeeeee" stroke="#ccc" stroke-width="2"/>
+
+  <!-- Angry eyebrows -->
+  <path d="M70 88 Q83 78 93 86"  stroke="#333" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+  <path d="M127 86 Q137 78 150 88" stroke="#333" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+
+  <!-- Angry eyes (red) -->
+  <circle cx="84"  cy="98" r="8" fill="#e63946"/>
+  <circle cx="136" cy="98" r="8" fill="#e63946"/>
+  <circle cx="84"  cy="98" r="4" fill="#222"/>
+  <circle cx="136" cy="98" r="4" fill="#222"/>
+  <circle cx="85"  cy="97" r="1.5" fill="white"/>
+  <circle cx="137" cy="97" r="1.5" fill="white"/>
+
+  <!-- Snout -->
+  <ellipse cx="110" cy="118" rx="24" ry="15" fill="#f5d5d5"/>
+  <ellipse cx="110" cy="112" rx="6"  ry="4"  fill="#f0a0a0"/>
+
+  <!-- Angry grimace -->
+  <path d="M94 128 Q110 120 126 128" stroke="#c00" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+
+  <!-- Teeth (gritted) -->
+  <rect x="100" y="126" width="9" height="7" rx="1.5" fill="white" stroke="#ddd" stroke-width="0.5"/>
+  <rect x="111" y="126" width="9" height="7" rx="1.5" fill="white" stroke="#ddd" stroke-width="0.5"/>
+
+  <!-- Body with overalls -->
+  <ellipse cx="110" cy="200" rx="50" ry="48" fill="#eeeeee" stroke="#ccc" stroke-width="2"/>
+  <!-- Overalls straps -->
+  <rect x="89"  cy="168" width="16" height="60" rx="4" fill="#333" opacity="0.65" y="168"/>
+  <rect x="115" cy="168" width="16" height="60" rx="4" fill="#333" opacity="0.65" y="168"/>
+  <!-- Overalls bib -->
+  <rect x="89" y="168" width="42" height="26" rx="4" fill="#444" opacity="0.6"/>
+
+  <!-- Left arm (holding chainsaw) -->
+  <path d="M60 186 Q40 170 32 152" stroke="#eeeeee" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M60 186 Q40 170 32 152" stroke="#ccc"    stroke-width="19" stroke-linecap="round" fill="none"/>
+
+  <!-- ===== CHAINSAW ===== -->
+  <!-- Handle body -->
+  <rect x="6"  y="132" width="50" height="22" rx="5" fill="#555"/>
+  <!-- Engine bump -->
+  <rect x="18" y="124" width="28" height="12" rx="3" fill="#444"/>
+  <!-- Engine detail / vent lines -->
+  <line x1="22" y1="125" x2="22" y2="135" stroke="#666" stroke-width="1.5"/>
+  <line x1="28" y1="125" x2="28" y2="135" stroke="#666" stroke-width="1.5"/>
+  <line x1="34" y1="125" x2="34" y2="135" stroke="#666" stroke-width="1.5"/>
+  <!-- Engine knob -->
+  <circle cx="32" cy="140" r="5" fill="#aaa"/>
+  <circle cx="32" cy="140" r="2.5" fill="#777"/>
+  <!-- Guide bar -->
+  <rect x="8"  y="150" width="82" height="12" rx="4" fill="#999"/>
+  <!-- Chain teeth -->
+  <rect x="56" y="148" width="7"  height="16" rx="2" fill="#bbb"/>
+  <rect x="66" y="148" width="7"  height="16" rx="2" fill="#bbb"/>
+  <rect x="76" y="148" width="7"  height="16" rx="2" fill="#bbb"/>
+  <rect x="86" y="150" width="7"  height="12" rx="2" fill="#bbb"/>
+  <!-- Motion lines -->
+  <line x1="92" y1="152" x2="102" y2="148" stroke="#e63946" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+  <line x1="92" y1="158" x2="104" y2="158" stroke="#e63946" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+
+  <!-- Right arm (raised fist) -->
+  <path d="M160 182 Q178 162 184 142" stroke="#eeeeee" stroke-width="22" stroke-linecap="round" fill="none"/>
+  <path d="M160 182 Q178 162 184 142" stroke="#ccc"    stroke-width="19" stroke-linecap="round" fill="none"/>
+  <!-- Fist -->
+  <circle cx="184" cy="138" r="15" fill="#eeeeee" stroke="#ccc" stroke-width="2"/>
+  <!-- Knuckle lines -->
+  <path d="M176 133 Q184 130 192 133" stroke="#ccc" stroke-width="1.5" fill="none"/>
+  <path d="M175 139 Q184 136 193 139" stroke="#ccc" stroke-width="1.5" fill="none"/>
+
+  <!-- Anger lines / emanation marks -->
+  <path d="M162 72 L168 58" stroke="#e63946" stroke-width="3" stroke-linecap="round"/>
+  <path d="M178 64 L186 54" stroke="#e63946" stroke-width="3" stroke-linecap="round"/>
+  <path d="M172 80 L182 76" stroke="#e63946" stroke-width="3" stroke-linecap="round"/>
+</svg>

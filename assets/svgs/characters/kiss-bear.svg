@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="230" viewBox="0 0 200 230">
+
+  <!-- Bear ears -->
+  <circle cx="52"  cy="52" r="22" fill="white" stroke="#ddd" stroke-width="2"/>
+  <circle cx="148" cy="52" r="22" fill="white" stroke="#ddd" stroke-width="2"/>
+  <circle cx="52"  cy="52" r="13" fill="#f5d5d5"/>
+  <circle cx="148" cy="52" r="13" fill="#f5d5d5"/>
+
+  <!-- Head -->
+  <ellipse cx="100" cy="100" rx="55" ry="52" fill="white" stroke="#ddd" stroke-width="2"/>
+
+  <!-- Snout -->
+  <ellipse cx="100" cy="116" rx="26" ry="17" fill="#f5d5d5"/>
+
+  <!-- Eyes — closed happy crescents -->
+  <path d="M72 88 Q79 81 86 88"  stroke="#333" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+  <path d="M114 88 Q121 81 128 88" stroke="#333" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+
+  <!-- Nose -->
+  <ellipse cx="100" cy="112" rx="7" ry="4.5" fill="#ccc"/>
+
+  <!-- Pucker / kiss mouth -->
+  <circle cx="100" cy="124" r="6" fill="#f78da7" opacity="0.9"/>
+  <circle cx="100" cy="124" r="3" fill="#f06080"/>
+
+  <!-- Cheeks -->
+  <circle cx="68"  cy="108" r="11" fill="#f5a0b0" opacity="0.45"/>
+  <circle cx="132" cy="108" r="11" fill="#f5a0b0" opacity="0.45"/>
+
+  <!-- Body -->
+  <ellipse cx="100" cy="188" rx="50" ry="44" fill="white" stroke="#ddd" stroke-width="2"/>
+
+  <!-- Shirt -->
+  <ellipse cx="100" cy="162" rx="46" ry="19" fill="#7AB2E1"/>
+
+  <!-- Arms -->
+  <ellipse cx="46"  cy="178" rx="20" ry="11" fill="white" stroke="#ddd" stroke-width="1.5" transform="rotate(-28 46 178)"/>
+  <ellipse cx="154" cy="170" rx="20" ry="11" fill="white" stroke="#ddd" stroke-width="1.5" transform="rotate(22 154 170)"/>
+
+  <!-- Floating hearts (right side) -->
+  <path d="M145 68 Q148 62 154 68 Q160 62 163 68 L154 80 Z" fill="#f78da7"/>
+  <path d="M160 44 Q162 40 167 44 Q172 40 174 44 L167 52 Z" fill="#f78da7" opacity="0.65"/>
+  <path d="M128 38 Q130 34 134 38 Q138 34 140 38 L134 45 Z" fill="#f78da7" opacity="0.45"/>
+
+  <!-- Heart sparkle dots -->
+  <circle cx="172" cy="60" r="2" fill="#f78da7" opacity="0.5"/>
+  <circle cx="155" cy="35" r="1.5" fill="#f78da7" opacity="0.4"/>
+</svg>

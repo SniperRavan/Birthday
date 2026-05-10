@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="230" viewBox="0 0 320 230">
+
+  <!-- ======== BIRTHDAY CAKE (center) ======== -->
+  <!-- Plate shadow -->
+  <ellipse cx="160" cy="218" rx="58" ry="7" fill="rgba(0,0,0,0.08)"/>
+
+  <!-- Bottom tier -->
+  <rect x="105" y="158" width="110" height="56" rx="8" fill="#4a8bbf"/>
+  <rect x="105" y="152" width="110" height="16" rx="8" fill="#5a9fd4"/>
+  <path d="M105 164 Q118 158 131 164 Q144 158 157 164 Q170 158 183 164 Q196 158 215 164" stroke="white" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <circle cx="130" cy="178" r="5" fill="white" opacity="0.55"/>
+  <circle cx="160" cy="182" r="5" fill="#f78da7" opacity="0.8"/>
+  <circle cx="190" cy="178" r="5" fill="white" opacity="0.55"/>
+
+  <!-- Top tier -->
+  <rect x="125" y="116" width="70" height="44" rx="6" fill="#5a9fd4"/>
+  <rect x="125" y="111" width="70" height="14" rx="6" fill="#7AB2E1"/>
+  <path d="M125 121 Q135 115 145 121 Q155 115 165 121 Q175 115 185 121 Q195 115 195 121" stroke="white" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <circle cx="145" cy="135" r="4" fill="white" opacity="0.55"/>
+  <circle cx="160" cy="138" r="4" fill="#f78da7" opacity="0.8"/>
+  <circle cx="175" cy="135" r="4" fill="white" opacity="0.55"/>
+
+  <!-- Candles (3) -->
+  <rect x="139" y="94" width="8" height="22" rx="3" fill="#f78da7"/>
+  <rect x="156" y="90" width="8" height="26" rx="3" fill="#ffd700"/>
+  <rect x="173" y="94" width="8" height="22" rx="3" fill="#f78da7"/>
+
+  <!-- Flames -->
+  <ellipse cx="143" cy="92" rx="4"   ry="6"   fill="#ff8800"/>
+  <ellipse cx="143" cy="90" rx="2.2" ry="3.8" fill="#ffdd00"/>
+  <ellipse cx="160" cy="88" rx="4"   ry="6"   fill="#ff8800"/>
+  <ellipse cx="160" cy="86" rx="2.2" ry="3.8" fill="#ffdd00"/>
+  <ellipse cx="177" cy="92" rx="4"   ry="6"   fill="#ff8800"/>
+  <ellipse cx="177" cy="90" rx="2.2" ry="3.8" fill="#ffdd00"/>
+
+  <!-- ======== BROWN BEAR (left) ======== -->
+  <circle cx="50"  cy="112" r="10" fill="#8B5E3C"/>
+  <circle cx="74"  cy="112" r="10" fill="#8B5E3C"/>
+  <circle cx="50"  cy="112" r="6"  fill="#c08060"/>
+  <circle cx="74"  cy="112" r="6"  fill="#c08060"/>
+  <ellipse cx="62" cy="128" rx="20" ry="19" fill="#8B5E3C"/>
+  <ellipse cx="62" cy="135" rx="10" ry="7"  fill="#c08060"/>
+  <circle cx="54"  cy="124" r="3.5" fill="#333"/>
+  <circle cx="70"  cy="124" r="3.5" fill="#333"/>
+  <circle cx="55"  cy="123" r="1.2" fill="white"/>
+  <circle cx="71"  cy="123" r="1.2" fill="white"/>
+  <ellipse cx="62" cy="131" rx="2.8" ry="2" fill="#333"/>
+  <path d="M57 137 Q62 142 67 137" stroke="#333" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <circle cx="48"  cy="132" r="4.5" fill="#f5a0b0" opacity="0.45"/>
+  <circle cx="76"  cy="132" r="4.5" fill="#f5a0b0" opacity="0.45"/>
+  <!-- Body + scarf -->
+  <ellipse cx="62" cy="178" rx="22" ry="28" fill="#8B5E3C"/>
+  <ellipse cx="62" cy="150" rx="20" ry="7"  fill="#f78da7"/>
+  <!-- Arms up -->
+  <path d="M40 164 Q26 148 31 133" stroke="#8B5E3C" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M84 164 Q98 148 93 133" stroke="#8B5E3C" stroke-width="13" stroke-linecap="round" fill="none"/>
+
+  <!-- ======== WHITE BEAR (right) ======== -->
+  <circle cx="246" cy="112" r="10" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <circle cx="270" cy="112" r="10" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <circle cx="246" cy="112" r="6"  fill="#f5d5d5"/>
+  <circle cx="270" cy="112" r="6"  fill="#f5d5d5"/>
+  <ellipse cx="258" cy="128" rx="20" ry="19" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <ellipse cx="258" cy="135" rx="10" ry="7"  fill="#f5d5d5"/>
+  <circle cx="250" cy="124" r="3.5" fill="#333"/>
+  <circle cx="266" cy="124" r="3.5" fill="#333"/>
+  <circle cx="251" cy="123" r="1.2" fill="white"/>
+  <circle cx="267" cy="123" r="1.2" fill="white"/>
+  <ellipse cx="258" cy="131" rx="2.8" ry="2" fill="#aaa"/>
+  <path d="M253 137 Q258 142 263 137" stroke="#aaa" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+  <circle cx="244" cy="132" r="4.5" fill="#f5a0b0" opacity="0.45"/>
+  <circle cx="272" cy="132" r="4.5" fill="#f5a0b0" opacity="0.45"/>
+  <ellipse cx="258" cy="178" rx="22" ry="28" fill="white" stroke="#ddd" stroke-width="1.5"/>
+  <ellipse cx="258" cy="150" rx="20" ry="7"  fill="#7AB2E1"/>
+  <path d="M236 164 Q222 148 227 133" stroke="white" stroke-width="13" stroke-linecap="round" fill="none"/>
+  <path d="M280 164 Q294 148 289 133" stroke="white" stroke-width="13" stroke-linecap="round" fill="none"/>
+
+  <!-- ======== CHICK (in front of cake) ======== -->
+  <ellipse cx="160" cy="194" rx="14" ry="13" fill="#ffd700"/>
+  <ellipse cx="160" cy="184" rx="11" ry="10" fill="#ffd700"/>
+  <path d="M155 187 L160 192 L165 187 Z" fill="#FF8C00"/>
+  <circle cx="155" cy="181" r="2.5" fill="#333"/>
+  <circle cx="165" cy="181" r="2.5" fill="#333"/>
+  <circle cx="155.6" cy="180.4" r="0.8" fill="white"/>
+  <circle cx="165.6" cy="180.4" r="0.8" fill="white"/>
+  <ellipse cx="149" cy="194" rx="7" ry="5" fill="#f0c010" transform="rotate(-20 149 194)"/>
+  <ellipse cx="171" cy="194" rx="7" ry="5" fill="#f0c010" transform="rotate(20 171 194)"/>
+</svg>
